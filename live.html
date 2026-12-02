@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Samanvay Live – control room for crowds and incidents</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/live.css">
+</head>
+<body>
+<header><nav aria-label="Main">
+  <a class="logo" href="index.html">Samanvay</a>
+  <a class="l" href="index.html">Home</a>
+  <a class="l" href="desk.html">Help desk</a>
+  <a class="l" href="#" aria-current="page">Live control room</a>
+  <a class="l" href="about.html">About and contact</a>
+  <button id="theme" type="button" aria-label="Toggle light and dark mode">Theme</button>
+</nav></header>
+
+<main>
+<section class="top"><div class="wrap">
+  <h1>Live control room</h1>
+  <p class="lede">Watch crowd pressure build zone by zone, then hold entry, divert flow or broadcast to teams before a crowd becomes an incident. The numbers are simulated for this demo.</p>
+  <div class="bar">
+    <div><label for="ev">Event</label><select id="ev"></select></div>
+    <span class="pill" id="live" role="status">Live <span id="clock"></span></span>
+    <button class="btn ghost" id="pause" type="button">Pause updates</button>
+  </div>
+  <div class="stats" aria-live="polite">
+    <div><b id="st-crowd">0</b>people on site (estimate)</div>
+    <div><b id="st-crit">0</b>zones at critical level</div>
+    <div><b id="st-hold">0</b>entries on hold</div>
+    <div><b id="st-alert">0</b>open alerts</div>
+  </div>
+</div></section>
+
+<div class="wrap grid">
+  <section aria-labelledby="zh"><h2 id="zh">Zones</h2><div class="zones" id="zones"></div></section>
+  <div class="side">
+    <section class="card" aria-labelledby="ah"><h2 id="ah">Alerts</h2><div id="alerts"></div></section>
+    <section class="card" aria-labelledby="bh"><h2 id="bh">Broadcast to teams</h2>
+      <form id="bf" novalidate>
+        <label for="aud" style="font-weight:600;font-size:.9rem">Send to</label>
+        <select id="aud"><option>All teams</option><option>Medical team</option><option>Crowd control</option><option>Fire and safety</option><option>Help desk</option><option>Logistics</option></select>
+        <label for="msg" style="font-weight:600;font-size:.9rem;display:block;margin-top:.6rem">Message</label>
+        <textarea id="msg" rows="2" placeholder="Example: Move two volunteers to the north barricade"></textarea>
+        <p class="err" id="e-msg" role="alert"></p>
+        <button class="btn" type="submit">Send broadcast</button>
+      </form>
+    </section>
+    <section class="card" aria-labelledby="lh"><h2 id="lh">Action log</h2><ul class="log" id="log" role="log" aria-live="polite"></ul></section>
+  </div>
+</div>
+</main>
+<footer><div class="wrap">Simulated data for demonstration. In a real emergency, call 112 and 108 and escalate to the on-site commander.</div></footer>
+
+<script src="js/theme.js" defer></script>
+<script src="js/live.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About Samanvay and how to contact us</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+<header><nav aria-label="Main">
+  <a class="logo" href="index.html">Samanvay</a>
+  <a class="l" href="index.html">Home</a>
+  <a class="l" href="desk.html">Help desk</a>
+  <a class="l" href="live.html">Live control room</a>
+  <a class="l" href="#" aria-current="page">About and contact</a>
+  <button id="theme" type="button" aria-label="Toggle light and dark mode">Theme</button>
+</nav></header>
+<main>
+<section class="top"><div class="wrap">
+  <h1>Built for the people who run Odisha’s biggest days</h1>
+  <p class="lede">Samanvay is a concept for one shared operations platform that replaces scattered chat groups and paper lists at large institutional events.</p>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>About us</h2>
+  <p>From Rath Yatra in Puri to the Mukteshwar Dance Festival, university convocations and state sports meets, Odisha’s calendar is full of events that draw thousands of people. Coordinating them still depends on WhatsApp groups, paper checklists and verbal instructions. Information gaps follow, responses are late, and afterwards nobody can say who did what.</p>
+  <p>Samanvay, a Hindi word for coordination, exists to close that gap. We are designing a single place where venue setup, crowd management, vendor delivery and emergency response are visible to everyone who needs them, in real time.</p>
+  <div class="cols">
+    <article><h3>Our mission</h3><p>Give every coordinator, volunteer and responder the same live picture, so a problem reported at one gate reaches the right team within minutes.</p></article>
+    <article><h3>Who we serve</h3><p>Event organisers, university administrations, sports associations, temple and festival committees, and the district teams who support them.</p></article>
+    <article><h3>How we work</h3><p>We start with a small pilot at one event, measure what changes, and extend only what proves useful on the ground.</p></article>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>What a pilot should prove</h2>
+  <p>These are the targets we would measure at a first pilot, such as a university convocation, not results from past events.</p>
+  <div class="tg">
+    <div><b>&lt; 2 min</b>from report to dispatch</div>
+    <div><b>1 board</b>instead of 10 or more chat groups</div>
+    <div><b>100%</b>of incidents with a time-stamped owner</div>
+    <div><b>Same day</b>post-event accountability report</div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact us</h2>
+  <p>Planning an event, or want to run a pilot? Tell us a little about it and we will get back to you.</p>
+  <div class="cgrid">
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:hello@samanvay.example">hello@samanvay.example</a></dd>
+      <dt>Based in</dt><dd>Bhubaneswar, Odisha, India</dd>
+      <dt>Reply time</dt><dd>We aim to reply within two working days.</dd>
+      <dt>In an emergency</dt><dd>Call 112 (national emergency), 108 (ambulance) or 101 (fire service). Samanvay does not replace emergency services.</dd>
+    </dl>
+    <form class="card" id="cf" novalidate aria-label="Contact form">
+      <label for="n" style="margin-top:0">Your name</label><input id="n" autocomplete="name">
+      <p class="err" id="e-n" role="alert"></p>
+      <label for="m">Email address</label><input id="m" type="email" autocomplete="email">
+      <p class="err" id="e-m" role="alert"></p>
+      <label for="o">You are an</label>
+      <select id="o"><option>Event organiser</option><option>University or college</option><option>Sports association</option><option>Festival or temple committee</option><option>Government department</option></select>
+      <label for="t">Message</label><textarea id="t" rows="4" placeholder="Event name, expected crowd size and what you need help with"></textarea>
+      <p class="err" id="e-t" role="alert"></p>
+      <button class="btn" type="submit">Send message</button>
+      <div id="done" role="status"></div>
+    </form>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Concept prototype for the integrated event operations and real-time incident response challenge (TX-MGT-02). The demo contact form does not send mail yet.</div></footer>
+<script src="js/theme.js" defer></script>
+<script src="js/about.js" defer></script>
+</body>
+</html>

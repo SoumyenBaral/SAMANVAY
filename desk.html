@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Samanvay Help Desk – report and track event incidents</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/desk.css">
+</head>
+<body>
+<header><nav aria-label="Main">
+  <a class="logo" href="index.html">Samanvay</a>
+  <a class="l" href="index.html">Home</a>
+  <a class="l" href="#" aria-current="page">Help desk</a>
+  <a class="l" href="live.html">Live control room</a>
+  <a class="l" href="about.html">About and contact</a>
+  <button id="theme" type="button" aria-label="Toggle light and dark mode">Theme</button>
+</nav></header>
+<main>
+<section class="top"><div class="wrap">
+  <h1>Help desk: report and track incidents</h1>
+  <p class="lede">A working demo of the desk. Choose an event, report an incident, then move it through dispatch and resolution as a control-room operator would. Nothing is saved when you reload.</p>
+</div></section>
+<div class="wrap"><div class="panel">
+  <label for="ev" style="margin-top:0">Event</label>
+  <select id="ev"></select>
+  <div class="tgrid">
+    <form id="form" novalidate aria-label="Report an incident">
+      <h3>Report an incident</h3>
+      <label for="type">Type</label>
+      <select id="type"><option value="">Select a type</option><option>Medical</option><option>Crowd surge</option><option>Fire or safety</option><option>Lost child or person</option><option>Vendor or supply</option><option>Venue fault</option></select>
+      <p class="err" id="e-type" role="alert"></p>
+      <label for="zone">Zone</label><select id="zone"></select>
+      <label for="sev">Severity</label>
+      <select id="sev"><option value="low">Low – can wait</option><option value="med" selected>Medium – needs a team soon</option><option value="high">High – immediate danger</option></select>
+      <label for="desc">What is happening?</label>
+      <textarea id="desc" rows="3" placeholder="Example: Barricade down near gate 2, people pushing forward"></textarea>
+      <p class="err" id="e-desc" role="alert"></p>
+      <button class="btn" type="submit">Send report</button>
+    </form>
+    <div>
+      <h3>Control room board</h3>
+      <div class="stats" aria-live="polite">
+        <div><b id="s-open">0</b>open</div><div><b id="s-done">0</b>resolved</div><div><b id="s-avg">–</b>avg. time to dispatch</div>
+      </div>
+      <div class="filters" role="group" aria-label="Filter incidents">
+        <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-f="open" aria-pressed="false">Open</button>
+        <button class="chip" type="button" data-f="high" aria-pressed="false">High severity</button>
+        <button class="chip" type="button" data-f="done" aria-pressed="false">Resolved</button>
+      </div>
+      <input id="q" type="search" placeholder="Search by zone, type or description" aria-label="Search incidents" style="margin-bottom:var(--s2)">
+      <div id="board"></div>
+    </div>
+  </div>
+</div></div>
+</main>
+<footer><div class="wrap">Demo only. In a real emergency call 112 (national), 108 (ambulance) or 101 (fire).</div></footer>
+<script src="js/theme.js" defer></script>
+<script src="js/desk.js" defer></script>
+</body>
+</html>

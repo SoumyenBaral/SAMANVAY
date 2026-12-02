@@ -1,0 +1,15 @@
+/* ---------- Tokens: Pattachitra-inspired (lac red, indigo, turmeric on limestone) ---------- */
+:root{
+  --bg:#EEF0EA; --surface:#FFFFFF; --ink:#16193A; --muted:#4D5170; --line:#CDD1C6;
+  --red:#B3261E; --indigo:#1B2A5C; --gold:#E8A317; --green:#1E7B4F; --on-accent:#fff;
+  --r-s:6px; --r-m:14px; --s1:.5rem; --s2:1rem; --s3:1.5rem; --s4:3rem; --s5:5rem;
+  --head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0F1530; --surface:#182046; --ink:#EEF0F8; --muted:#A9AFD0; --line:#2C3668;
+  --red:#FF7A6E; --indigo:#9DB0FF; --gold:#F2B83A; --green:#5FD39B; --on-accent:#0F1530; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0F1530; --surface:#182046; --ink:#EEF0F8; --muted:#A9AFD0; --line:#2C3668;
+  --red:#FF7A6E; --indigo:#9DB0FF; --gold:#F2B83A; --green:#5FD39B; --on-accent:#0F1530; color-scheme:dark;}

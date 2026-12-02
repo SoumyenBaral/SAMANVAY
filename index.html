@@ -1,11 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Samanvay – one control room for every Odisha event</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/index.css">
 </head>
 <body>
-    <h1>hello</h1>
+<a class="skip" href="#top">Skip to main content</a>
+<header>
+<nav aria-label="Main">
+  <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="15" cy="15" r="5" fill="#E8A317"/><path d="M15 2v6M15 22v6M2 15h6M22 15h6" stroke="#B3261E" stroke-width="3"/></svg>Samanvay</a>
+  <a class="l" href="live.html">Live control room</a><a class="l" href="#problem">The gap</a><a class="l" href="#features">Features</a><a class="l" href="#faq">FAQ</a><a class="l" href="desk.html">Help desk</a><a class="l" href="about.html">About and contact</a>
+  <button id="theme" type="button" aria-label="Toggle light and dark mode">Theme</button>
+</nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+<div class="wrap">
+  <div>
+    <h1>Every volunteer, vendor and responder on one live board.</h1>
+    <p class="lede">Samanvay replaces WhatsApp groups and paper checklists with a single operations platform for convocations, sports meets, Rath Yatra and cultural festivals across Odisha.</p>
+    <div class="cta"><a class="btn" href="desk.html">Open the help desk</a><a class="btn ghost" href="#features">See how it works</a></div>
+  </div>
+  <aside class="feed" aria-label="Sample live feed">
+    <h2><a href="live.html">Live from Grand Road, Puri</a></h2>
+    <div id="heroFeed" aria-live="polite"></div>
+    <p class="feedgo">Open the live control room</p>
+  </aside>
+</div>
+</section>
+
+<!-- PROBLEM -->
+<section id="problem"><div class="wrap">
+  <h2>Big events run on forwarded messages</h2>
+  <p>Odisha hosts some of India’s largest gatherings. Yet venue setup, crowd control, vendor delivery and emergency response are coordinated through scattered WhatsApp groups, paper lists and shouted instructions. Nothing links them, so a blocked gate or a medical call can sit unseen for minutes.</p>
+  <div class="cmp">
+    <div class="box bad"><h3>Today</h3><ul>
+      <li>A crowd surge is reported in one group; the medical team is in another.</li>
+      <li>Vendor trucks arrive with no one holding the delivery slot.</li>
+      <li>After the event, nobody can say who responded, or when.</li></ul></div>
+    <div class="box"><h3>With Samanvay</h3><ul>
+      <li>One report reaches the right team automatically, with zone and severity.</li>
+      <li>Setup tasks and vendor slots are tracked against a shared clock.</li>
+      <li>Every action is time-stamped, so the post-event review writes itself.</li></ul></div>
+  </div>
+</div></section>
+
+<!-- FEATURES -->
+<section id="features" style="background:var(--surface)"><div class="wrap">
+  <h2>Built for the people on the ground</h2>
+  <div class="fgrid">
+    <article><h3>Incident desk</h3><p>Anyone can report in under 20 seconds. The platform routes it to the responsible team and starts a response timer.</p></article>
+    <article><h3>Venue setup tracker</h3><p>Stage, barricades, water points and signage are assigned to named people with a deadline, replacing the paper checklist.</p></article>
+    <article><h3>Crowd and zone view</h3><p>Each zone, from the main gate to the parking lot, shows its open incidents so coordinators spot pressure early.</p></article>
+    <article><h3>Vendor delivery slots</h3><p>Caterers, sound and tent suppliers book timed gate slots, which avoids queues at the venue entrance.</p></article>
+    <article><h3>Accountability log</h3><p>A tamper-evident timeline of who reported, who responded and how long it took, ready for the post-event review.</p></article>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section id="faq"><div class="wrap">
+  <h2>Questions organisers ask</h2>
+  <details><summary>Do volunteers need to install an app?</summary><p>No. Reporting works in a mobile browser, so volunteers can use any phone. Control-room staff use the full board.</p></details>
+  <details><summary>What if mobile networks are congested?</summary><p>Reports queue on the device and send as soon as a connection returns. For large crowds we recommend pairing it with a dedicated venue Wi-Fi or radio fallback.</p></details>
+  <details><summary>Can police, medical and municipal teams share it?</summary><p>Yes. Each team sees the incidents routed to it, while the control room sees everything, with roles set per event.</p></details>
+  <details><summary>Is this a replacement for emergency services?</summary><p>No. It coordinates on-site teams and logs the response. Serious emergencies should still be escalated to 112.</p></details>
+  <details><summary>Does the demo above save my data?</summary><p>No. It runs only in your browser and resets when you reload the page.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><h3>Samanvay</h3><p>One control room for convocations, sports meets, Rath Yatra, cultural festivals and government summits across Odisha, from Puri’s Grand Road to Konark’s open-air stage.</p></div>
+    <div><h3>Explore</h3><ul>
+      <li><a href="live.html">Live control room</a></li>
+      <li><a href="#problem">The gap we close</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="desk.html">Help desk</a></li>
+      <li><a href="about.html">About and contact</a></li>
+      <li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h3>Events we plan for</h3><ul>
+      <li>Rath Yatra, Puri</li><li>Mukteshwar Dance Festival</li><li>University convocations</li><li>State sports meets</li></ul></div>
+    <div><h3>Emergency numbers</h3><ul>
+      <li>112 – national emergency</li><li>108 – ambulance</li><li>101 – fire service</li></ul>
+      <p style="margin-top:.8rem">Based in Bhubaneswar, Odisha.</p></div>
+  </div>
+  <div class="fbar"><span>Concept prototype for the integrated event operations and real-time incident response challenge (TX-MGT-02).</span><a href="#top">Back to top</a></div>
+</div></footer>
+
+<script src="js/theme.js" defer></script>
+<script src="js/index.js" defer></script>
 </body>
 </html>
